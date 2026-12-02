@@ -72,4 +72,16 @@ Data was extracted from SQLite into Python using parameterized SQL joins while r
 ---
 ## Repository Structure
 ```text
-
+ott-subscriber-churn-analysis/
+├── README.md
+├── data/
+│   ├── customer_churn.db
+│   └── cleaned_churn_data.csv
+├── notebooks/
+│   └── ott_churn_analysis.ipynb
+└── visuals/
+    ├── correlation_heatmap.png
+    ├── monthly_vs_annual_churn.png
+    ├── churn_by_plan_tier.png
+    ├── churn_by_state.png
+    └── monthly_churn_trend.png
